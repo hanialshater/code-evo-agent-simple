@@ -1,0 +1,16 @@
+{
+    "name": "circle_packing",
+    "display_name": "Circle Packing in Unit Square",
+    "num_items": 26,
+    "benchmark": 2.635,
+    "target_pct": 99.0,
+    "solution_format": {
+        "type": "list",
+        "item_format": ["x", "y", "r"],
+        "length": 26
+    },
+    "constraints": {
+        "boundary": "unit_square",
+        "non_overlap": true
+    }
+}
